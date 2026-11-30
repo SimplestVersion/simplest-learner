@@ -1,0 +1,96 @@
+DUMBEST LEARNER: THE SCOREBOARD
+median [min-max] over seeds; 'never' = target not reached in the budget
+
+E1  The line (2 knobs). Target: score within 10% of the best line (0.1003). Budget 20,000 tries, 20 seeds.
+    learner    tries to target           reached   seconds   
+    lottery    1,148 [10-7,483]          20/20     0.005 [0.000-0.031]
+    hiker_all  108 [45-202]              20/20     0.000 [0.000-0.001]
+    compass    7 [4-10]                  20/20     0.000 [0.000-0.000]
+    Compass step-size sweep from (0, 0), score after 50 steps:
+      step 0.05  -> 0.1631
+      step 0.1   -> 0.1019
+      step 0.5   -> 0.1003
+      step 0.9   -> 0.1003
+      step 1.0   -> 0.5977
+      step 1.1   -> 4.117e+07
+      step 1.5   -> 6.295e+29
+
+E2  Paint the cat (knobs = pixels). Target: score at 5% of the start. Budget 200,000 tries, 5 seeds.
+    canvas  knobs  learner    setting       tries to target               reached  kept           seconds   
+    2x2     4      lottery    -             592 [199-732]                 5/5      -              0.00 [0.00-0.00]
+    2x2     4      hiker_one  0.3           28 [24-48]                    5/5      30 [20-37]%    0.00 [0.00-0.00]
+    2x2     4      hiker_all  0.1           28 [19-56]                    5/5      22 [15-58]%    0.00 [0.00-0.00]
+    2x2     4      compass    0.05          16 [16-16]                    5/5      -              0.00 [0.00-0.00]
+    4x4     16     lottery    -             never [never-never]           0/5      -              0.52 [0.52-0.52]
+    4x4     16     hiker_one  0.3           166 [158-216]                 5/5      24 [21-26]%    0.00 [0.00-0.00]
+    4x4     16     hiker_all  0.03          144 [117-156]                 5/5      34 [29-39]%    0.00 [0.00-0.00]
+    4x4     16     compass    0.05          16 [16-16]                    5/5      -              0.00 [0.00-0.00]
+    7x7     49     lottery    -             never [never-never]           0/5      -              0.54 [0.53-0.54]
+    7x7     49     hiker_one  0.3           557 [312-766]                 5/5      21 [16-30]%    0.00 [0.00-0.00]
+    7x7     49     hiker_all  0.03          357 [304-497]                 5/5      28 [19-31]%    0.00 [0.00-0.00]
+    7x7     49     compass    0.05          16 [16-16]                    5/5      -              0.00 [0.00-0.00]
+    14x14   196    lottery    -             never [never-never]           0/5      -              0.64 [0.63-0.64]
+    14x14   196    hiker_one  0.3           1,838 [1,399-2,116]           5/5      24 [22-29]%    0.01 [0.01-0.01]
+    14x14   196    hiker_all  0.01          1,778 [1,604-1,871]           5/5      37 [34-38]%    0.01 [0.01-0.01]
+    14x14   196    compass    0.05          16 [16-16]                    5/5      -              0.00 [0.00-0.00]
+    28x28   784    lottery    -             never [never-never]           0/5      -              0.95 [0.94-0.97]
+    28x28   784    hiker_one  0.3           7,077 [7,027-7,662]           5/5      26 [25-27]%    0.04 [0.04-0.04]
+    28x28   784    hiker_all  0.01          6,442 [6,275-6,766]           5/5      25 [25-25]%    0.07 [0.07-0.07]
+    28x28   784    compass    0.05          16 [16-16]                    5/5      -              0.00 [0.00-0.00]
+
+E3  Doodle classifiers. 3,000 tries each, 5 seeds, settings picked on validation accuracy (seed 0). Test accuracy in %.
+    problem      knobs    chance  learner    setting  test accuracy         kept           seconds (learning)  
+    catfish_7    100      50%     lottery    -        75.8 [55.2-81.4]      -              1.0 [1.0-1.2]       
+    catfish_7    100      50%     hiker_all  0.01     92.9 [92.7-93.0]      41 [40-41]%    1.0 [1.0-1.0]       
+    catfish_7    100      50%     hiker_one  0.2      92.3 [92.1-92.8]      38 [37-39]%    0.9 [0.9-1.0]       
+    catfish_7    100      50%     compass    0.1      92.5 [92.5-92.5]      -              2.5 [2.5-2.6]       
+    catfish_14   394      50%     lottery    -        70.6 [65.5-80.0]      -              2.6 [2.4-2.7]       
+    catfish_14   394      50%     hiker_all  0.005    92.7 [92.5-92.8]      40 [39-41]%    2.4 [2.3-2.5]       
+    catfish_14   394      50%     hiker_one  0.2      92.2 [92.0-92.5]      39 [38-40]%    2.4 [2.2-2.4]       
+    catfish_14   394      50%     compass    0.5      92.7 [92.6-92.7]      -              6.4 [6.2-6.5]       
+    catfish_28   1,570    50%     lottery    -        71.5 [69.7-73.0]      -              14.3 [13.2-15.1]    
+    catfish_28   1,570    50%     hiker_all  0.002    92.2 [91.8-92.5]      44 [42-45]%    14.4 [14.1-15.2]    
+    catfish_28   1,570    50%     hiker_one  0.1      91.4 [90.6-91.9]      38 [37-38]%    11.9 [11.6-12.7]    
+    catfish_28   1,570    50%     compass    0.1      91.8 [91.8-91.9]      -              41.8 [34.7-44.1]    
+    four_linear  3,140    25%     lottery    -        42.3 [41.7-45.2]      -              30.4 [29.5-30.6]    
+    four_linear  3,140    25%     hiker_all  0.005    87.9 [87.7-88.3]      32 [30-32]%    30.8 [29.9-31.1]    
+    four_linear  3,140    25%     hiker_one  0.2      84.9 [83.5-85.0]      37 [35-37]%    30.6 [29.4-31.0]    
+    four_linear  3,140    25%     compass    0.1      90.0 [90.0-90.2]      -              86.2 [81.8-91.2]    
+    four_net32   25,252   25%     lottery    -        36.4 [31.1-44.3]      -              47.3 [47.2-47.8]    
+    four_net32   25,252   25%     hiker_all  0.005    87.5 [86.8-87.6]      30 [29-31]%    47.6 [47.4-48.0]    
+    four_net32   25,252   25%     hiker_one  0.2      61.0 [53.5-70.1]      42 [41-43]%    49.2 [48.2-49.3]    
+    four_net32   25,252   25%     compass    0.5      91.1 [90.0-91.2]      -              137.0 [135.1-137.9] 
+    four_net128  100,996  25%     lottery    -        38.4 [32.8-40.0]      -              125.3 [122.9-126.0] 
+    four_net128  100,996  25%     hiker_all  0.005    87.4 [86.6-88.2]      25 [24-27]%    124.1 [123.6-124.4] 
+    four_net128  100,996  25%     hiker_one  0.2      50.7 [44.5-61.2]      43 [42-44]%    121.0 [120.4-121.5] 
+    four_net128  100,996  25%     compass    0.5      92.2 [92.1-92.6]      -              361.9 [360.4-364.1] 
+
+E4  The compass breaks: four_net32, 1,000 steps, seed 0.
+    step   final score   validation accuracy  dead hidden units 
+    0.01   0.3516        90.4                 0                 
+    0.1    0.1981        91.2                 0                 
+    0.5    0.0423        91.3                 3                 
+    1      0.1708        89.1                 25                
+    2      1.3863        25.0                 32                
+    5      1.3863        25.0                 32                
+
+E5  The real thing: our compass vs torch.optim.SGD on four_net32, 100 steps: PASS. Max relative difference 4.52e-13 (threshold 0.0001), torch 2.15.0+cpu.
+
+E6  What one call costs (median of 100 calls, 1 thread). A compass step = one score() + one direction().
+    problem      knobs    score() ms  direction() ms  compass step in tries 
+    catfish_7    100      0.254       0.375           2.5                   
+    catfish_14   394      0.483       0.835           2.7                   
+    catfish_28   1,570    1.593       3.190           3.0                   
+    four_linear  3,140    3.989       7.511           2.9                   
+    four_net32   25,252   9.021       17.591          3.0                   
+    four_net128  100,996  25.780      52.937          3.1                   
+
+Wall time per step of run_all.py:
+    data       0.0 min
+    E1         0.0 min
+    E2         0.4 min
+    E3        18.8 min
+    E4         0.6 min
+    E5         0.1 min
+    E6         0.2 min
+    total     20.2 min

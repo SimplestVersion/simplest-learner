@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "written": "2026-11-21T04:24:28-07:00",
+  "python": "3.14.9",
+  "libraries": {
+   "numpy": "2.5.5",
+   "torch": "2.15.0+cpu"
+  },
+  "machine": {
+   "cpu": "13th Gen Intel(R) Core(TM) i7-13700F",
+   "logical_cpus": 24
+  },
+  "threads": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  },
+  "settings": {
+   "COST_REPEATS": 100,
+   "SEEDS": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "THREADS_PER_PROCESS": 1
+  },
+  "seconds": 12.76
+ },
+ "repeats": 100,
+ "threads": 1,
+ "problems": [
+  {
+   "problem": "catfish_7",
+   "knobs": 100,
+   "score_ms": 0.2543114242143929,
+   "direction_ms": 0.37481903564184904,
+   "direction_in_tries": 1.473858426925659,
+   "compass_step_in_tries": 2.4738584269256587,
+   "lottery_ticket_ms": 0.0012444797903299332,
+   "all_knob_nudge_ms": 0.0015890109352767467
+  },
+  {
+   "problem": "catfish_14",
+   "knobs": 394,
+   "score_ms": 0.4829915123991668,
+   "direction_ms": 0.8348084520548582,
+   "direction_in_tries": 1.728412261135002,
+   "compass_step_in_tries": 2.7284122611350017,
+   "lottery_ticket_ms": 0.0036180135793983936,
+   "all_knob_nudge_ms": 0.004026514943689108
+  },
+  {
+   "problem": "catfish_28",
+   "knobs": 1570,
+   "score_ms": 1.5933170216158032,
+   "direction_ms": 3.1904115458019078,
+   "direction_in_tries": 2.002370841784186,
+   "compass_step_in_tries": 3.002370841784186,
+   "lottery_ticket_ms": 0.012694508768618107,
+   "all_knob_nudge_ms": 0.013718032278120518
+  },
+  {
+   "problem": "four_linear",
+   "knobs": 3140,
+   "score_ms": 3.9892479544505477,
+   "direction_ms": 7.510714000090957,
+   "direction_in_tries": 1.8827393247671496,
+   "compass_step_in_tries": 2.8827393247671496,
+   "lottery_ticket_ms": 0.025081040803343058,
+   "all_knob_nudge_ms": 0.02623099135234952
+  },
+  {
+   "problem": "four_net32",
+   "knobs": 25252,
+   "score_ms": 9.020563040394336,
+   "direction_ms": 17.591340991202742,
+   "direction_in_tries": 1.9501378031978958,
+   "compass_step_in_tries": 2.950137803197896,
+   "lottery_ticket_ms": 0.19396800780668855,
+   "all_knob_nudge_ms": 0.2021180116571486
+  },
+  {
+   "problem": "four_net128",
+   "knobs": 100996,
+   "score_ms": 25.77968401601538,
+   "direction_ms": 52.937260014005005,
+   "direction_in_tries": 2.053448753720885,
+   "compass_step_in_tries": 3.053448753720885,
+   "lottery_ticket_ms": 0.7766554481349885,
+   "all_knob_nudge_ms": 0.8173675159923732
+  }
+ ]
+}

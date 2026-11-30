@@ -1,0 +1,40 @@
+[project]
+name = "sv-learner"
+version = "0.1.0"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.14"
+dependencies = [
+    "marimo==0.25.2",
+    "matplotlib==3.11.2",
+    "numpy==2.5.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+]
+torch = [
+    "torch==2.15.0",
+]
+
+# Torch is used for exactly one thing: experiment E5, checking our hand-made
+# compass against PyTorch's. The CPU-only wheel is enough and much smaller.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.uv]
+# Install the optional CPU-only PyTorch comparison with `uv sync --locked --group torch`.
+default-groups = ["dev"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120

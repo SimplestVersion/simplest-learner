@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "written": "2026-11-21T04:30:47-07:00",
+  "python": "3.14.9",
+  "libraries": {
+   "numpy": "2.5.5"
+  },
+  "machine": {
+   "cpu": "13th Gen Intel(R) Core(TM) i7-13700F",
+   "logical_cpus": 24
+  },
+  "threads": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  },
+  "settings": {
+   "quick": false,
+   "only": [
+    "E1",
+    "E2",
+    "E4"
+   ]
+  },
+  "seconds": 63.35
+ },
+ "seconds": {
+  "data": 0.21801844600122422,
+  "E1": 0.1545147909782827,
+  "E2": 25.20256942207925,
+  "E3": 1130.3523897799896,
+  "E4": 37.7786657679826,
+  "E5": 5.0210756389424205,
+  "E6": 12.755556282005273
+ }
+}

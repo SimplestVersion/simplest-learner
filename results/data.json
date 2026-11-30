@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "written": "2026-11-21T04:29:44-07:00",
+  "python": "3.14.9",
+  "libraries": {
+   "numpy": "2.5.5"
+  },
+  "machine": {
+   "cpu": "13th Gen Intel(R) Core(TM) i7-13700F",
+   "logical_cpus": 24
+  },
+  "threads": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  },
+  "settings": {
+   "DOODLE_BUDGET": 3000,
+   "DOODLE_CLASSES": [
+    "cat",
+    "fish",
+    "apple",
+    "house"
+   ],
+   "DOODLE_KNOB_SCALE": 0.05,
+   "DOODLE_PROBLEMS": {
+    "catfish_7": {
+     "classes": [
+      "cat",
+      "fish"
+     ],
+     "side": 7,
+     "hidden": null
+    },
+    "catfish_14": {
+     "classes": [
+      "cat",
+      "fish"
+     ],
+     "side": 14,
+     "hidden": null
+    },
+    "catfish_28": {
+     "classes": [
+      "cat",
+      "fish"
+     ],
+     "side": 28,
+     "hidden": null
+    },
+    "four_linear": {
+     "classes": [
+      "cat",
+      "fish",
+      "apple",
+      "house"
+     ],
+     "side": 28,
+     "hidden": null
+    },
+    "four_net32": {
+     "classes": [
+      "cat",
+      "fish",
+      "apple",
+      "house"
+     ],
+     "side": 28,
+     "hidden": 32
+    },
+    "four_net128": {
+     "classes": [
+      "cat",
+      "fish",
+      "apple",
+      "house"
+     ],
+     "side": 28,
+     "hidden": 128
+    }
+   },
+   "DOODLE_URL": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/{name}.npy",
+   "REQUIRE_EPISODE_DATA": true,
+   "SPLIT_SEED": 0,
+   "TEST_PER_CLASS": 1000,
+   "TRAIN_PER_CLASS": 2000,
+   "VALIDATION_EVERY": 100,
+   "VALIDATION_PER_CLASS": 500
+  },
+  "seconds": 0.22
+ },
+ "files": {
+  "cat": {
+   "file": "cat.npy",
+   "doodles": 123202,
+   "sha256": "21a281839d3f2eef601d57d2338a4eafdf24649f8d0a0e42d3ec3e595911463e",
+   "matches_episode": true
+  },
+  "fish": {
+   "file": "fish.npy",
+   "doodles": 134150,
+   "sha256": "7ed4f4ce04546a0935149780c73fdd3c376d121e7df5ac1307586a78769e5fc9",
+   "matches_episode": true
+  },
+  "apple": {
+   "file": "apple.npy",
+   "doodles": 144722,
+   "sha256": "a70df0030c146cfe4aa9a17aa2a320d5f64ac166fdc3d2cfb439b8322fd8bb0d",
+   "matches_episode": true
+  },
+  "house": {
+   "file": "house.npy",
+   "doodles": 135420,
+   "sha256": "92e1de1e129349525cb63f6dba6d1b54a0db0a3fc4f18b77cf9f1be4105b2a19",
+   "matches_episode": true
+  }
+ },
+ "piles_per_class": {
+  "train": 2000,
+  "validation": 500,
+  "test": 1000
+ },
+ "attribution": "Doodles: Quick, Draw! dataset by Google, CC BY 4.0, https://github.com/googlecreativelab/quickdraw-dataset"
+}
